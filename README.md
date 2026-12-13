@@ -13,7 +13,7 @@ environmental action more accessible and engaging.
 
 **Project focus:** Artificial Intelligence · Environmental
 Sustainability · Waste Management · Recycling · Circular Economy
-
+https://main.ddhuqyuxk2047.amplifyapp.com/
 ------------------------------------------------------------------------
 
 ## 🌍 Problem
